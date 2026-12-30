@@ -1,0 +1,8 @@
+name: Pruebas
+on: [push, pull_request]
+jabs:
+  probar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: action/checkout@v4
+      - run: python3 notas.py
